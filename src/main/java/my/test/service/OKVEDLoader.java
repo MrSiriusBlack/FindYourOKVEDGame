@@ -14,7 +14,7 @@ public class OKVEDLoader {
             FileUtils.copyURLToFile(uri.toURL(), file);
             int a = 1;
         } catch (Exception e) {
-            e.printStackTrace();
+            throw new RuntimeException(e);
         }
     }
 }

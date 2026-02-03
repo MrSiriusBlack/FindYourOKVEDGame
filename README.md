@@ -8,3 +8,4 @@
 Использованные библиотеки:
 1. Source: https://mvnrepository.com/artifact/com.googlecode.libphonenumber/libphonenumber
 2. Source: https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind
+3. Source: https://mvnrepository.com/artifact/commons-io/commons-io

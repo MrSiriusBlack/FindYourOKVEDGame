@@ -14,13 +14,12 @@ public class GameProcessor {
     private OKVEDParser okvedParser = new OKVEDParser();
     private MatchFinder matchFinder = new MatchFinder();
 
-    private final String URL = "https://github.com/bergstar/testcase/blob/master/okved.json";
+    private final String URL = "https://raw.githubusercontent.com/bergstar/testcase/refs/heads/master/okved.json";
     private final String FILE_NAME = "okved.json";
 
     public void process() {
 
-        // Переделать под работу с Github API
-        // okvedLoader.load(URL, FILE_NAME);
+        okvedLoader.load(URL, FILE_NAME);
 
         Map<String, String> okvedMap = okvedParser.parse(FILE_NAME); // Код ОКВЭД, Наименование
 
@@ -59,6 +58,7 @@ public class GameProcessor {
             System.out.print("Enter telephone number: ");
             phoneNumber = scanner.nextLine();
         }
+        scanner.close();
     }
 
     private Map<String, String> toSearchingMap(Map<String, String> map) {
