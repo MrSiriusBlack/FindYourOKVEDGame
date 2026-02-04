@@ -25,7 +25,7 @@ public class PhoneNormalizer {
             return validateNumber(normalizedNumber);
         }
         return createResponse(false, parseException.getMessage());
-    };
+    }
 
     private PhoneNormalizerResponse validateNumber(String number) {
         if (number.length() != 12) {

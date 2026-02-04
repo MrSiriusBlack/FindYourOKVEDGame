@@ -9,10 +9,10 @@ import java.util.TreeMap;
 
 public class GameProcessor {
 
-    private PhoneNormalizer phoneNormalizer = new PhoneNormalizer();
-    private OKVEDLoader okvedLoader = new OKVEDLoader();
-    private OKVEDParser okvedParser = new OKVEDParser();
-    private MatchFinder matchFinder = new MatchFinder();
+    private final PhoneNormalizer phoneNormalizer = new PhoneNormalizer();
+    private final OKVEDLoader okvedLoader = new OKVEDLoader();
+    private final OKVEDParser okvedParser = new OKVEDParser();
+    private final MatchFinder matchFinder = new MatchFinder();
 
     private final String URL = "https://raw.githubusercontent.com/bergstar/testcase/refs/heads/master/okved.json";
     private final String FILE_NAME = "okved.json";
