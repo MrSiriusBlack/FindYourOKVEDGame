@@ -6,7 +6,12 @@ import my.test.dto.PhoneNormalizerResponse;
 
 public class PhoneNormalizer {
 
-    PhoneNormalizerResponse normalize(String number) {
+    /**
+     * Нормализует переданный номер телефона, если это возможно
+     * @param number номер телефона
+     * @return номер в нормализованном виде
+     */
+    public PhoneNormalizerResponse normalize(String number) {
         var phoneUtil = PhoneNumberUtil.getInstance();
         Exception parseException = null;
         String normalizedNumber =  null;

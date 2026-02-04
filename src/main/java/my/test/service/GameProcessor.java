@@ -17,6 +17,10 @@ public class GameProcessor {
     private final String URL = "https://raw.githubusercontent.com/bergstar/testcase/refs/heads/master/okved.json";
     private final String FILE_NAME = "okved.json";
 
+    /**
+     * Основной метод. Получает справочник ОКВЭД и телефон для игры.
+     * Для выхода из игры команда 'exit'
+     */
     public void process() {
 
         okvedLoader.load(URL, FILE_NAME);

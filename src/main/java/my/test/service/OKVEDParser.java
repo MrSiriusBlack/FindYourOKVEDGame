@@ -12,6 +12,11 @@ public class OKVEDParser {
 
     private static final ObjectMapper mapper = new ObjectMapper();
 
+    /**
+     * Преобразует справочник ОКВЭД Json -> Map
+     * @param fileName имя файл справочника
+     * @return Структура, содержащая коды и наименования ОКВЭД
+     */
     public Map<String, String> parse(String fileName) {
 
         Map<String, String> okvedMap = new HashMap<>();
